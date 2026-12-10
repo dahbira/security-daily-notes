@@ -1,0 +1,114 @@
+{
+  "keep_days": 30,
+  "updated": "2026-12-11",
+  "jobs": [
+    {
+      "id": "expel-associate-soc-analyst",
+      "date_sent": "2026-12-11",
+      "title": "Associate SOC Analyst",
+      "company": "Expel",
+      "remote": "Remote (USA only)",
+      "salary": "USD 85,000-90,000",
+      "url": "https://remotive.com/remote/jobs/all-others/associate-soc-analyst-3362641"
+    },
+    {
+      "id": "powerschool-associate-soc-analyst",
+      "date_sent": "2026-12-11",
+      "title": "Associate SOC Analyst",
+      "company": "PowerSchool",
+      "remote": "Check posting (location varies)",
+      "salary": "Not listed",
+      "url": "https://jobformore.com/jobs/powerschool-hiring-associate-soc-analyst/"
+    },
+    {
+      "id": "bluomega-junior-system-security-analyst",
+      "date_sent": "2026-12-11",
+      "title": "Junior System Security Analyst",
+      "company": "Blu Omega",
+      "remote": "Remote (US role - verify eligibility)",
+      "salary": "USD 45,000-65,000",
+      "url": "https://www.indeed.com/q-security-analysts-entry-level-remote-jobs.html"
+    },
+    {
+      "id": "agileit-cybersecurity-analyst-mssp",
+      "date_sent": "2026-12-11",
+      "title": "Cyber Security Analyst (MSSP/SOC, Microsoft Defender/Sentinel)",
+      "company": "Agile IT",
+      "remote": "Remote (US citizens only)",
+      "salary": "USD 62,400-83,200",
+      "url": "https://www.wayup.com/i-j-Cyber-Security-Analyst-MSSP-SOC-for-Microsoft-Defender-Sentinel-Agile-IT-803666828442721/"
+    },
+    {
+      "id": "silversky-mssp-analyst-l1",
+      "date_sent": "2026-12-11",
+      "title": "MSSP Analyst L1",
+      "company": "SilverSky",
+      "remote": "Check posting",
+      "salary": "Not listed",
+      "url": "https://jobright.ai/jobs/info/698632e78ca8121a3a6861ea"
+    },
+    {
+      "id": "hamiltonbarnes-l1-soc-analyst-mssp",
+      "date_sent": "2026-12-11",
+      "title": "L1 SOC Analyst (MSSP)",
+      "company": "Hamilton Barnes client",
+      "remote": "Hybrid (UK)",
+      "salary": "GBP 24,000-26,000 + 15% bonus",
+      "url": "https://www.hamilton-barnes.com/candidates/job/l1-soc-analyst---mssp/"
+    },
+    {
+      "id": "canonical-associate-linux-support-engineer",
+      "date_sent": "2026-12-11",
+      "title": "Associate Linux Support Engineer",
+      "company": "Canonical",
+      "remote": "Remote worldwide (open to Nigeria)",
+      "salary": "Not listed",
+      "url": "https://trulyremotework.com/remote-entry-level-jobs"
+    },
+    {
+      "id": "vc3-noc-analyst-i-parttime",
+      "date_sent": "2026-12-11",
+      "title": "NOC Analyst I (weekend/evening shifts, part-time)",
+      "company": "VC3",
+      "remote": "Remote (US)",
+      "salary": "Not listed",
+      "url": "https://www.jobleads.com/us/job/remote-noc-analyst-i-weekend-evening-shifts--united-states--e6b621ba4b214ebabd1726e6ce451962c"
+    },
+    {
+      "id": "vc3-noc-analyst-i-evenings-overnight",
+      "date_sent": "2026-12-11",
+      "title": "NOC Analyst I (evenings/overnight)",
+      "company": "VC3",
+      "remote": "Remote (US)",
+      "salary": "Not listed",
+      "url": "https://www.remoterocketship.com/us/company/vc3/jobs/noc-analyst-i-evenings-overnight-united-states-remote/"
+    },
+    {
+      "id": "jsi-noc-analyst-ii-remote-overnight",
+      "date_sent": "2026-12-11",
+      "title": "NOC Analyst II (remote, overnight)",
+      "company": "JSI",
+      "remote": "Remote (US)",
+      "salary": "USD 54,386-87,018",
+      "url": "https://www.dice.com/jobs/q-entry+level+noc+analyst-jobs"
+    },
+    {
+      "id": "icf-associate-cyber-security-analyst",
+      "date_sent": "2026-12-11",
+      "title": "Associate Cyber Security Analyst",
+      "company": "ICF",
+      "remote": "Fully remote (any US location)",
+      "salary": "Not listed",
+      "url": "https://www.indeed.com/q-entry-level-cyber-security-data-analyst-remote-jobs.html"
+    },
+    {
+      "id": "remote4africa-security-board",
+      "date_sent": "2026-12-11",
+      "title": "Security Analyst and related remote roles",
+      "company": "Remote4Africa (board, vetted Africa-open roles)",
+      "remote": "Remote/hybrid (Nigeria, Kenya, Ghana, South Africa eligible)",
+      "salary": "Varies",
+      "url": "https://remote4africa.com/categories/computer-security-it?page=2"
+    }
+  ]
+}
