@@ -1,0 +1,42 @@
+{
+  "updated": "2026-12-11",
+  "note_pattern": "3 study notes, then a lab note every 4th day",
+  "cycle": {
+    "position_today": 1,
+    "next_lab_date": "2026-12-14"
+  },
+  "sy0_701_domain_rotation": [
+    "threats-attacks",
+    "architecture",
+    "implementation",
+    "operations",
+    "governance"
+  ],
+  "current_domain": "threats-attacks",
+  "domain_started": "2026-12-03",
+  "covered_topics": [
+    { "date": "2026-12-03", "type": "study", "topic": "phishing-social-engineering", "domain": "threats-attacks" },
+    { "date": "2026-12-04", "type": "study", "topic": "malware-types-delivery-mechanisms", "domain": "threats-attacks" },
+    { "date": "2026-12-05", "type": "study", "topic": "network-application-attacks", "domain": "threats-attacks" },
+    { "date": "2026-12-06", "type": "lab", "topic": "wazuh-lab-01-install-manager", "lab_step": 1 },
+    { "date": "2026-12-07", "type": "study", "topic": "threats-actors-attack-vectors-iocs", "domain": "threats-attacks" },
+    { "date": "2026-12-08", "type": "study", "topic": "vulnerabilities-exploits-attack-surface", "domain": "threats-attacks" },
+    { "date": "2026-12-09", "type": "study", "topic": "password-authentication-attacks", "domain": "threats-attacks" },
+    { "date": "2026-12-10", "type": "lab", "topic": "wazuh-lab-02-add-windows-agent", "lab_step": 2 },
+    { "date": "2026-12-11", "type": "study", "topic": "wireless-on-path-attacks", "domain": "threats-attacks" }
+  ],
+  "lab_sequence": [
+    "install Wazuh manager",
+    "add Windows agent",
+    "Sysmon config",
+    "first simulated attack",
+    "detection timeline write-up",
+    "alerting rules",
+    "phishing triage playbook"
+  ],
+  "lab_completed": [
+    "2026-12-06: install Wazuh manager",
+    "2026-12-10: add Windows agent"
+  ],
+  "lab_next": "Sysmon config (step 3, scheduled 2026-12-14)"
+}
