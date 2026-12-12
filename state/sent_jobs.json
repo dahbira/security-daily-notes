@@ -1,6 +1,6 @@
 {
   "keep_days": 30,
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "jobs": [
     {
       "id": "expel-associate-soc-analyst",
@@ -109,6 +109,105 @@
       "remote": "Remote/hybrid (Nigeria, Kenya, Ghana, South Africa eligible)",
       "salary": "Varies",
       "url": "https://remote4africa.com/categories/computer-security-it?page=2"
+    },
+    {
+      "id": "underdefense-soc-analyst-l1",
+      "date_sent": "2026-12-13",
+      "title": "SOC Analyst (L1)",
+      "company": "UnderDefense",
+      "remote": "Remote/Office (hybrid listed; international MDR)",
+      "salary": "USD 60,000-90,000",
+      "url": "https://www.indeed.com/q-entry-level-soc-analyst-remote-jobs.html"
+    },
+    {
+      "id": "saic-tier1-soc-analyst",
+      "date_sent": "2026-12-13",
+      "title": "Tier 1 SOC Analyst",
+      "company": "SAIC",
+      "remote": "Remote (US; likely requires US eligibility)",
+      "salary": "Not listed",
+      "url": "https://www.remoterocketship.com/us/jobs/soc-analyst/"
+    },
+    {
+      "id": "junior-soc-analyst-ibeju-lekki-lagos",
+      "date_sent": "2026-12-13",
+      "title": "Junior SOC Analyst",
+      "company": "Confidential employer (via Indeed NG)",
+      "remote": "On-site, Ibeju-Lekki, Lagos",
+      "salary": "Not listed",
+      "url": "https://ng.indeed.com/q-soc-analyst,-entry-level-l-lagos-jobs.html"
+    },
+    {
+      "id": "huiospay-junior-cyber-security-analyst",
+      "date_sent": "2026-12-13",
+      "title": "Junior Cyber Security Analyst",
+      "company": "HUIOSPAY LIMITED",
+      "remote": "Nigeria (check posting)",
+      "salary": "Not listed",
+      "url": "https://www.glassdoor.com/Job/nigeria-cybersecurity-jobs-jobs-SRCH_IL.0,7_IN177_KO8,26.htm"
+    },
+    {
+      "id": "zendtrax-cybersecurity-officer",
+      "date_sent": "2026-12-13",
+      "title": "Cybersecurity Officer",
+      "company": "Zendtrax Technologies Ltd",
+      "remote": "Nigeria (check posting)",
+      "salary": "Not listed",
+      "url": "https://www.glassdoor.com/Job/nigeria-cybersecurity-jobs-jobs-SRCH_IL.0,7_IN177_KO8,26.htm"
+    },
+    {
+      "id": "landover-it-officer-hardware-infra",
+      "date_sent": "2026-12-13",
+      "title": "IT Officer (Hardware and Infrastructure)",
+      "company": "Landover Company",
+      "remote": "On-site, Lagos",
+      "salary": "NGN 150,000-250,000/month",
+      "url": "https://jobchecknigeria.work/jobs/5b4010b8-a782-49ee-9890-88596beccd1d"
+    },
+    {
+      "id": "tilson-network-operations-analyst-i",
+      "date_sent": "2026-12-13",
+      "title": "Network Operations Analyst I (NOC)",
+      "company": "Tilson / ITG Communications",
+      "remote": "Remote (US)",
+      "salary": "Not listed",
+      "url": "https://www.ziprecruiter.com/Jobs/Remote-Noc"
+    },
+    {
+      "id": "procircular-soc-analyst-i-ii",
+      "date_sent": "2026-12-13",
+      "title": "SOC Analyst I / II",
+      "company": "ProCircular",
+      "remote": "North Liberty, IA area (US)",
+      "salary": "USD 50-59/hour",
+      "url": "https://www.simplyhired.com/job/P97c1rvx2GwsOaLjzV_rrVQGgyA46Tcjhfay-8Gy6IYigrz2ICw9sA"
+    },
+    {
+      "id": "virtualvocations-security-analyst-crowdstrike",
+      "date_sent": "2026-12-13",
+      "title": "Security Analyst (CrowdStrike Falcon triage, rotational shifts)",
+      "company": "Via VirtualVocations (hand-screened remote board)",
+      "remote": "Remote (US-focused board)",
+      "salary": "Not listed",
+      "url": "https://www.virtualvocations.com/q-remote-security-analyst-jobs.html"
+    },
+    {
+      "id": "jobgether-nigeria-cybersecurity-board",
+      "date_sent": "2026-12-13",
+      "title": "60 remote cybersecurity roles open to candidates in Nigeria",
+      "company": "Jobgether (board: GitLab, Buffer, Alpaca and others)",
+      "remote": "Remote (open from Nigeria)",
+      "salary": "Avg board range USD 127K-205K (all levels)",
+      "url": "https://jobgether.com/remote-jobs/nigeria/cybersecurity"
+    },
+    {
+      "id": "glassdoor-nigeria-cybersecurity-board",
+      "date_sent": "2026-12-13",
+      "title": "325 cybersecurity jobs in Nigeria (aggregator board)",
+      "company": "Glassdoor Nigeria",
+      "remote": "Mixed on-site/hybrid/remote",
+      "salary": "Varies",
+      "url": "https://www.glassdoor.com/Job/nigeria-cybersecurity-jobs-jobs-SRCH_IL.0,7_IN177_KO8,26.htm"
     }
   ]
 }
