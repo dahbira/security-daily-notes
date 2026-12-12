@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "note_pattern": "3 study notes, then a lab note every 4th day",
   "cycle": {
-    "position_today": 1,
+    "position_today": 3,
     "next_lab_date": "2026-12-14"
   },
   "sy0_701_domain_rotation": [
@@ -23,7 +23,8 @@
     { "date": "2026-12-08", "type": "study", "topic": "vulnerabilities-exploits-attack-surface", "domain": "threats-attacks" },
     { "date": "2026-12-09", "type": "study", "topic": "password-authentication-attacks", "domain": "threats-attacks" },
     { "date": "2026-12-10", "type": "lab", "topic": "wazuh-lab-02-add-windows-agent", "lab_step": 2 },
-    { "date": "2026-12-11", "type": "study", "topic": "wireless-on-path-attacks", "domain": "threats-attacks" }
+    { "date": "2026-12-11", "type": "study", "topic": "wireless-on-path-attacks", "domain": "threats-attacks" },
+    { "date": "2026-12-13", "type": "study", "topic": "indicators-of-malicious-activity", "domain": "threats-attacks" }
   ],
   "lab_sequence": [
     "install Wazuh manager",
