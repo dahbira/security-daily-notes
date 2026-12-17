@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-18",
   "note_pattern": "3 study notes, then a lab note every 4th day",
   "cycle": {
-    "position_today": 3,
-    "next_lab_date": "2026-12-14"
+    "position_today": 4,
+    "next_lab_date": "2026-12-22"
   },
   "sy0_701_domain_rotation": [
     "threats-attacks",
@@ -24,7 +24,12 @@
     { "date": "2026-12-09", "type": "study", "topic": "password-authentication-attacks", "domain": "threats-attacks" },
     { "date": "2026-12-10", "type": "lab", "topic": "wazuh-lab-02-add-windows-agent", "lab_step": 2 },
     { "date": "2026-12-11", "type": "study", "topic": "wireless-on-path-attacks", "domain": "threats-attacks" },
-    { "date": "2026-12-13", "type": "study", "topic": "indicators-of-malicious-activity", "domain": "threats-attacks" }
+    { "date": "2026-12-13", "type": "study", "topic": "indicators-of-malicious-activity", "domain": "threats-attacks" },
+    { "date": "2026-12-14", "type": "study", "topic": "supply-chain-cloud-cryptographic-attacks", "domain": "threats-attacks" },
+    { "date": "2026-12-15", "type": "study", "topic": "supply-chain-cloud-cryptographic-attacks", "domain": "threats-attacks" },
+    { "date": "2026-12-16", "type": "study", "topic": "fileless-malware-living-off-the-land", "domain": "threats-attacks" },
+    { "date": "2026-12-17", "type": "study", "topic": "indicators-of-malicious-activity", "domain": "threats-attacks" },
+    { "date": "2026-12-18", "type": "lab", "topic": "wazuh-lab-03-sysmon-config", "lab_step": 3 }
   ],
   "lab_sequence": [
     "install Wazuh manager",
@@ -37,7 +42,9 @@
   ],
   "lab_completed": [
     "2026-12-06: install Wazuh manager",
-    "2026-12-10: add Windows agent"
+    "2026-12-10: add Windows agent",
+    "2026-12-18: Sysmon config"
   ],
-  "lab_next": "Sysmon config (step 3, scheduled 2026-12-14)"
+  "lab_next": "first simulated attack (step 4, scheduled 2026-12-22)",
+  "note": "Two duplicate slugs on 2026-12-15 and 2026-12-17; next study note should pick a fresh threats-attacks subtopic or move to architecture domain."
 }
