@@ -1,50 +1,167 @@
 {
-  "updated": "2026-12-18",
-  "note_pattern": "3 study notes, then a lab note every 4th day",
-  "cycle": {
-    "position_today": 4,
-    "next_lab_date": "2026-12-22"
+  "updated": "2026-12-26",
+  "day_count": 19,
+  "rotation": "Security+ SY0-701 domains in order: threats/attacks -> architecture -> implementation -> operations -> governance; every 4th day = next Wazuh home SOC lab step",
+  "current_domain": "implementation (started day 17) -> next: operations, governance",
+  "covered": [
+    {
+      "date": "2026-12-03",
+      "day": 1,
+      "type": "study_note",
+      "topic": "Phishing & Social Engineering",
+      "file": "notes/2026-12-03-phishing-social-engineering.md"
+    },
+    {
+      "date": "2026-12-04",
+      "day": 2,
+      "type": "study_note",
+      "topic": "Malware types & delivery mechanisms",
+      "file": "notes/2026-12-04-malware-types-delivery-mechanisms.md"
+    },
+    {
+      "date": "2026-12-05",
+      "day": 3,
+      "type": "study_note",
+      "topic": "Network & application attacks (DoS/DDoS, on-path/MITM, injection)",
+      "file": "notes/2026-12-05-network-application-attacks.md"
+    },
+    {
+      "date": "2026-12-06",
+      "day": 4,
+      "type": "lab_step",
+      "topic": "Wazuh home SOC lab step 1: install Wazuh manager (all-in-one) on LNX-SRV01 192.168.1.150",
+      "file": "notes/2026-12-06-wazuh-lab-01-install-manager.md"
+    },
+    {
+      "date": "2026-12-07",
+      "day": 5,
+      "type": "study_note",
+      "topic": "Threat actors, attack vectors & indicators of compromise (IoCs)",
+      "file": "notes/2026-12-07-threat-actors-attack-vectors-iocs.md"
+    },
+    {
+      "date": "2026-12-08",
+      "day": 6,
+      "type": "study_note",
+      "topic": "Vulnerabilities, exploits & attack surfaces (CVE/CVSS, zero-days, CISA KEV, exploitation detection)",
+      "file": "notes/2026-12-08-vulnerabilities-exploits-attack-surface.md"
+    },
+    {
+      "date": "2026-12-09",
+      "day": 7,
+      "type": "study_note",
+      "topic": "Password & authentication attacks (brute force, spraying, credential stuffing, MFA fatigue)",
+      "file": "notes/2026-12-09-password-authentication-attacks.md"
+    },
+    {
+      "date": "2026-12-10",
+      "day": 8,
+      "type": "lab_step",
+      "topic": "Wazuh home SOC lab step 2: add Windows agent (WIN-WS01 192.168.1.114) to Wazuh manager on LNX-SRV01 192.168.1.150",
+      "file": "notes/2026-12-10-wazuh-lab-02-add-windows-agent.md"
+    },
+    {
+      "date": "2026-12-15",
+      "day": 9,
+      "type": "study_note",
+      "topic": "Supply chain, cloud-based & cryptographic attacks (typosquatting, dependency confusion, exposed keys, downgrade, collision, birthday)",
+      "file": "notes/2026-12-15-supply-chain-cloud-cryptographic-attacks.md"
+    },
+    {
+      "date": "2026-12-16",
+      "day": 10,
+      "type": "study_note",
+      "topic": "Fileless malware & living-off-the-land (LotL/LOLBins) techniques with detection angles",
+      "file": "notes/2026-12-16-fileless-malware-living-off-the-land.md"
+    },
+    {
+      "date": "2026-12-17",
+      "day": 11,
+      "type": "study_note",
+      "topic": "Indicators of malicious activity (account, network, host, data) - threats/attacks domain wrap-up",
+      "file": "notes/2026-12-17-indicators-of-malicious-activity.md"
+    },
+    {
+      "date": "2026-12-19",
+      "day": 12,
+      "type": "lab_step",
+      "topic": "Wazuh home SOC lab step 3: Sysmon install + SwiftOnSecurity config on WIN-WS01 192.168.1.114, Sysmon channel wired into Wazuh agent on LNX-SRV01 192.168.1.150",
+      "file": "notes/2026-12-19-wazuh-lab-03-sysmon-config.md"
+    },
+    {
+      "date": "2026-12-20",
+      "day": 13,
+      "type": "study_note",
+      "topic": "Security architecture: zero trust vs perimeter, control plane vs data plane, segmentation & cloud shared responsibility",
+      "file": "notes/2026-12-20-zero-trust-control-plane-data-plane-segmentation.md"
+    },
+    {
+      "date": "2026-12-21",
+      "day": 14,
+      "type": "study_note",
+      "topic": "Cloud & virtualization security: VMs vs containers vs serverless, IaC, resilience (backups, redundancy), control-plane logging detection angles",
+      "file": "notes/2026-12-21-cloud-virtualization-security.md"
+    },
+    {
+      "date": "2026-12-22",
+      "day": 15,
+      "type": "study_note",
+      "topic": "Resilience & redundancy in secure architecture: RAID, clustering, load balancing, power (UPS/generator/PDU), geographic dispersal, HA vs fault tolerance, MTTR/MTBF/RTO/RPO",
+      "file": "notes/2026-12-22-resilience-redundancy-high-availability.md"
+    },
+    {
+      "date": "2026-12-23",
+      "day": 16,
+      "type": "lab_step",
+      "topic": "Wazuh home SOC lab step 4: first simulated attack on WIN-WS01 (192.168.1.114) - brute-force (4625), encoded PowerShell (Sysmon EID 1), discovery + download-cradle shape (EID 3), detection timeline on manager (LNX-SRV01 192.168.1.150)",
+      "file": "notes/2026-12-23-wazuh-lab-04-first-simulated-attack.md"
+    },
+    {
+      "date": "2026-12-24",
+      "day": 17,
+      "type": "study_note",
+      "topic": "Identity & Access Management: AAA, authentication factors, MFA types, SSO/federation (SAML/OAuth/OIDC), passwordless (FIDO2/passkeys) - implementation domain kickoff",
+      "file": "notes/2026-12-24-identity-access-management-aaa-mfa-sso.md"
+    },
+    {
+      "date": "2026-12-25",
+      "day": 18,
+      "type": "study_note",
+      "topic": "Authorization models & account hardening: RBAC vs ABAC, least privilege, PAM, secure baselines (implementation domain)",
+      "file": "notes/2026-12-25-authorization-models-account-hardening.md"
+    },
+    {
+      "date": "2026-12-26",
+      "day": 19,
+      "type": "study_note",
+      "topic": "Secure protocols & network implementation: TLS/HTTPS, SSH, IPsec, S/MIME, DNSSEC/DoH/DoT, WPA3/802.1X/EAP, SNMPv3, NTPsec/NTS",
+      "file": "notes/2026-12-26-secure-protocols-network-implementation.md"
+    }
+  ],
+  "next": {
+    "day": 20,
+    "type": "lab_step",
+    "domain": "n/a (lab day)",
+    "suggested_topic": "Wazuh home SOC lab step 5: detection timeline write-up - reconstruct the day-16 simulated attack (brute force 4625, encoded PowerShell Sysmon EID 1, discovery/download EID 3) as a minute-by-minute timeline in the Wazuh dashboard, with screenshots and a portfolio-ready narrative"
   },
-  "sy0_701_domain_rotation": [
-    "threats-attacks",
-    "architecture",
-    "implementation",
-    "operations",
-    "governance"
-  ],
-  "current_domain": "threats-attacks",
-  "domain_started": "2026-12-03",
-  "covered_topics": [
-    { "date": "2026-12-03", "type": "study", "topic": "phishing-social-engineering", "domain": "threats-attacks" },
-    { "date": "2026-12-04", "type": "study", "topic": "malware-types-delivery-mechanisms", "domain": "threats-attacks" },
-    { "date": "2026-12-05", "type": "study", "topic": "network-application-attacks", "domain": "threats-attacks" },
-    { "date": "2026-12-06", "type": "lab", "topic": "wazuh-lab-01-install-manager", "lab_step": 1 },
-    { "date": "2026-12-07", "type": "study", "topic": "threats-actors-attack-vectors-iocs", "domain": "threats-attacks" },
-    { "date": "2026-12-08", "type": "study", "topic": "vulnerabilities-exploits-attack-surface", "domain": "threats-attacks" },
-    { "date": "2026-12-09", "type": "study", "topic": "password-authentication-attacks", "domain": "threats-attacks" },
-    { "date": "2026-12-10", "type": "lab", "topic": "wazuh-lab-02-add-windows-agent", "lab_step": 2 },
-    { "date": "2026-12-11", "type": "study", "topic": "wireless-on-path-attacks", "domain": "threats-attacks" },
-    { "date": "2026-12-13", "type": "study", "topic": "indicators-of-malicious-activity", "domain": "threats-attacks" },
-    { "date": "2026-12-14", "type": "study", "topic": "supply-chain-cloud-cryptographic-attacks", "domain": "threats-attacks" },
-    { "date": "2026-12-15", "type": "study", "topic": "supply-chain-cloud-cryptographic-attacks", "domain": "threats-attacks" },
-    { "date": "2026-12-16", "type": "study", "topic": "fileless-malware-living-off-the-land", "domain": "threats-attacks" },
-    { "date": "2026-12-17", "type": "study", "topic": "indicators-of-malicious-activity", "domain": "threats-attacks" },
-    { "date": "2026-12-18", "type": "lab", "topic": "wazuh-lab-03-sysmon-config", "lab_step": 3 }
-  ],
-  "lab_sequence": [
-    "install Wazuh manager",
-    "add Windows agent",
-    "Sysmon config",
-    "first simulated attack",
-    "detection timeline write-up",
-    "alerting rules",
-    "phishing triage playbook"
-  ],
-  "lab_completed": [
-    "2026-12-06: install Wazuh manager",
-    "2026-12-10: add Windows agent",
-    "2026-12-18: Sysmon config"
-  ],
-  "lab_next": "first simulated attack (step 4, scheduled 2026-12-22)",
-  "note": "Two duplicate slugs on 2026-12-15 and 2026-12-17; next study note should pick a fresh threats-attacks subtopic or move to architecture domain."
+  "lab_track": {
+    "note": "Every 4th day is a lab step. Day 4 manager install, Day 8 Windows agent, Day 12 Sysmon config, Day 16 first simulated attack done. Day 20 next = detection timeline write-up.",
+    "sequence": [
+      "install Wazuh manager",
+      "add Windows agent",
+      "Sysmon config",
+      "first simulated attack",
+      "detection timeline write-up",
+      "alerting rules",
+      "phishing triage playbook"
+    ],
+    "completed_steps": [
+      "install Wazuh manager (guide committed 2026-12-06)",
+      "add Windows agent (guide committed 2026-12-10)",
+      "Sysmon config (guide committed 2026-12-19)",
+      "first simulated attack (guide committed 2026-12-23)"
+    ],
+    "next_lab_step_index": 4,
+    "environment": "VirtualBox 192.168.1.0/24, WIN-WS01 192.168.1.114, LNX-SRV01 192.168.1.150"
+  }
 }
