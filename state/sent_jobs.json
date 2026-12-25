@@ -1,6 +1,7 @@
 {
   "keep_days": 30,
-  "updated": "2026-12-13",
+  "updated": "2026-12-26",
+  "note": "Rolling window of roles already sent in the morning job digest; used to avoid re-sending duplicates. Full history lives in the automation state store.",
   "jobs": [
     {
       "id": "expel-associate-soc-analyst",
@@ -208,6 +209,105 @@
       "remote": "Mixed on-site/hybrid/remote",
       "salary": "Varies",
       "url": "https://www.glassdoor.com/Job/nigeria-cybersecurity-jobs-jobs-SRCH_IL.0,7_IN177_KO8,26.htm"
+    },
+    {
+      "id": "agile-defense-cyber-watch-analyst-1",
+      "date_sent": "2026-12-26",
+      "title": "Cyber Watch Analyst 1 (Day / Swing / Night shifts)",
+      "company": "Agile Defense",
+      "remote": "Remote (US defense contractor - verify eligibility)",
+      "salary": "USD 65,000-75,000",
+      "url": "https://www.glassdoor.com/Job/remote-entry-level-cyber-security-jobs-SRCH_IL.0,6_IS11047_KO7,33.htm"
+    },
+    {
+      "id": "dice-remote-soc-analyst-contract-hire",
+      "date_sent": "2026-12-26",
+      "title": "SOC Analyst (fully remote, contract-to-hire, early-career)",
+      "company": "Undisclosed (via Dice)",
+      "remote": "Remote (US - verify eligibility)",
+      "salary": "USD 45/hour",
+      "url": "https://www.dice.com/jobs/q-soc+analyst-l-remote-jobs"
+    },
+    {
+      "id": "senseifi-security-analyst-intern",
+      "date_sent": "2026-12-26",
+      "title": "Security Analyst Intern",
+      "company": "SenseiFi",
+      "remote": "Nigeria",
+      "salary": "Not listed",
+      "url": "https://www.myjobmag.com/jobs-by-title/security-analyst"
+    },
+    {
+      "id": "athena-cyber-security-analyst",
+      "date_sent": "2026-12-26",
+      "title": "Cyber Security Analyst",
+      "company": "Athena",
+      "remote": "Nigeria",
+      "salary": "Not listed",
+      "url": "https://www.myjobmag.com/jobs-by-title/security-analyst"
+    },
+    {
+      "id": "workevolve-cyber-security-analyst",
+      "date_sent": "2026-12-26",
+      "title": "Cyber Security Analyst",
+      "company": "Work Evolve Limited",
+      "remote": "Nigeria",
+      "salary": "Not listed",
+      "url": "https://www.glassdoor.com/Job/nigeria-information-security-analyst-jobs-SRCH_IL.0,7_IN177_KO8,36.htm"
+    },
+    {
+      "id": "aureole-cybersecurity-analyst-sportsbook",
+      "date_sent": "2026-12-26",
+      "title": "Cybersecurity Analyst (Sportsbook / Gaming industry)",
+      "company": "Aureole Consulting Limited",
+      "remote": "Ikeja, Lagos (Easy Apply)",
+      "salary": "Not listed",
+      "url": "https://www.glassdoor.com/Job/nigeria-information-security-analyst-jobs-SRCH_IL.0,7_IN177_KO8,36.htm"
+    },
+    {
+      "id": "radiology-partners-it-support-analyst",
+      "date_sent": "2026-12-26",
+      "title": "IT Support Analyst (SSO, ServiceNow, IAM exposure)",
+      "company": "Radiology Partners",
+      "remote": "Remote (US - verify eligibility)",
+      "salary": "USD 65,000-75,000",
+      "url": "https://www.glassdoor.com/Job/remote-entry-level-cyber-security-jobs-SRCH_IL.0,6_IS11047_KO7,33.htm"
+    },
+    {
+      "id": "bhg-financial-cyber-security-analyst",
+      "date_sent": "2026-12-26",
+      "title": "Cyber Security Analyst (company-sponsored training/certs)",
+      "company": "BHG Financial",
+      "remote": "Remote (US - verify eligibility)",
+      "salary": "Not listed",
+      "url": "https://www.glassdoor.com/Job/remote-entry-level-cyber-security-jobs-SRCH_IL.0,6_IS11047_KO7,33.htm"
+    },
+    {
+      "id": "foundant-junior-security-engineer",
+      "date_sent": "2026-12-26",
+      "title": "Junior Security Engineer (Azure, PowerShell, IAM)",
+      "company": "Foundant Technologies",
+      "remote": "Remote (US - verify eligibility)",
+      "salary": "Not listed",
+      "url": "https://www.glassdoor.com/Job/remote-entry-level-cyber-security-jobs-SRCH_IL.0,6_IS11047_KO7,33.htm"
+    },
+    {
+      "id": "flagler-junior-network-engineer-msp",
+      "date_sent": "2026-12-26",
+      "title": "Junior Network Engineer (MSP, CCNA path)",
+      "company": "Flagler Technologies",
+      "remote": "Remote/Hybrid (US - verify eligibility)",
+      "salary": "Not listed",
+      "url": "https://www.indeed.com/q-entry-level-remote-noc-engineer-jobs.html"
+    },
+    {
+      "id": "novara-technical-support-associate",
+      "date_sent": "2026-12-26",
+      "title": "Technical Support Associate (0-2 yrs, SaaS risk platform)",
+      "company": "Novara",
+      "remote": "Remote (US work eligibility required per posting)",
+      "salary": "USD 27.47-38.30/hour",
+      "url": "https://www.indeed.com/q-it-support-specialist-entry-level-remote-jobs.html"
     }
   ]
 }
