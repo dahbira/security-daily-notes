@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26",
-  "day_count": 19,
+  "updated": "2026-12-28",
+  "day_count": 20,
   "rotation": "Security+ SY0-701 domains in order: threats/attacks -> architecture -> implementation -> operations -> governance; every 4th day = next Wazuh home SOC lab step",
   "current_domain": "implementation (started day 17) -> next: operations, governance",
   "covered": [
@@ -136,16 +136,23 @@
       "type": "study_note",
       "topic": "Secure protocols & network implementation: TLS/HTTPS, SSH, IPsec, S/MIME, DNSSEC/DoH/DoT, WPA3/802.1X/EAP, SNMPv3, NTPsec/NTS",
       "file": "notes/2026-12-26-secure-protocols-network-implementation.md"
+    },
+    {
+      "date": "2026-12-28",
+      "day": 20,
+      "type": "lab_step",
+      "topic": "Wazuh home SOC lab step 5: detection timeline write-up - reconstruct the day-16 simulated attack as a minute-by-minute timeline (dashboard + indexer JSON export), MITRE ATT&CK mapping, portfolio-ready incident narrative",
+      "file": "notes/2026-12-28-wazuh-lab-05-detection-timeline-writeup.md"
     }
   ],
   "next": {
-    "day": 20,
-    "type": "lab_step",
-    "domain": "n/a (lab day)",
-    "suggested_topic": "Wazuh home SOC lab step 5: detection timeline write-up - reconstruct the day-16 simulated attack (brute force 4625, encoded PowerShell Sysmon EID 1, discovery/download EID 3) as a minute-by-minute timeline in the Wazuh dashboard, with screenshots and a portfolio-ready narrative"
+    "day": 21,
+    "type": "study_note",
+    "domain": "implementation",
+    "suggested_topic": "Cryptography & PKI implementation: symmetric vs asymmetric, hashing, digital signatures, certificates, key management, encryption at rest/in transit/in use - SOC detection angles (rogue certs, downgrade attempts, expired certs)"
   },
   "lab_track": {
-    "note": "Every 4th day is a lab step. Day 4 manager install, Day 8 Windows agent, Day 12 Sysmon config, Day 16 first simulated attack done. Day 20 next = detection timeline write-up.",
+    "note": "Every 4th day is a lab step. Day 4 manager install, Day 8 Windows agent, Day 12 Sysmon config, Day 16 first simulated attack, Day 20 detection timeline write-up done. Day 24 next = custom alerting rules.",
     "sequence": [
       "install Wazuh manager",
       "add Windows agent",
@@ -159,9 +166,10 @@
       "install Wazuh manager (guide committed 2026-12-06)",
       "add Windows agent (guide committed 2026-12-10)",
       "Sysmon config (guide committed 2026-12-19)",
-      "first simulated attack (guide committed 2026-12-23)"
+      "first simulated attack (guide committed 2026-12-23)",
+      "detection timeline write-up (guide committed 2026-12-28)"
     ],
-    "next_lab_step_index": 4,
+    "next_lab_step_index": 5,
     "environment": "VirtualBox 192.168.1.0/24, WIN-WS01 192.168.1.114, LNX-SRV01 192.168.1.150"
   }
 }
