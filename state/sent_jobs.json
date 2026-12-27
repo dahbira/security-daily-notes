@@ -1,6 +1,6 @@
 {
   "keep_days": 30,
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "note": "Rolling window of roles already sent in the morning job digest; used to avoid re-sending duplicates. Full history lives in the automation state store.",
   "jobs": [
     {
@@ -308,6 +308,96 @@
       "remote": "Remote (US work eligibility required per posting)",
       "salary": "USD 27.47-38.30/hour",
       "url": "https://www.indeed.com/q-it-support-specialist-entry-level-remote-jobs.html"
+    },
+    {
+      "id": "supabase-entry-level-secops-engineer",
+      "date_sent": "2026-12-28",
+      "title": "Entry-level SecOps Engineer",
+      "company": "Supabase",
+      "remote": "Remote worldwide (hires from Africa)",
+      "salary": "Not listed",
+      "url": "https://www.remoterocketship.com/country/africa/jobs/cyber-security-analyst/"
+    },
+    {
+      "id": "erecruiter-soc-analyst-ii-lagos",
+      "date_sent": "2026-12-28",
+      "title": "SOC Analyst II (fully remote, full-time or contract)",
+      "company": "eRecruiter Nigeria (client, IT/Tech sector)",
+      "remote": "Fully remote (Lagos-based client)",
+      "salary": "Not listed",
+      "url": "https://builtin.com/job/soc-analyst-ii/10304979"
+    },
+    {
+      "id": "teknowledge-soc-analyst-tier1-lagos",
+      "date_sent": "2026-12-28",
+      "title": "SOC Analyst (Tier 1 triage, SIEM)",
+      "company": "TeKnowledge",
+      "remote": "Nigeria (Lagos; NYSC completion required)",
+      "salary": "Not listed",
+      "url": "https://ng.indeed.com/q-soc-analyst-jobs.html"
+    },
+    {
+      "id": "cynerion-soc-analyst-l1-l2-lagos",
+      "date_sent": "2026-12-28",
+      "title": "SOC Analyst (L1 / L2, 24/7 SOC, SIEM/EDR/XDR)",
+      "company": "Cynerion (SHIELD Lagos)",
+      "remote": "On-site/shift, Lagos",
+      "salary": "Not listed",
+      "url": "https://cynerion.com/careers.html"
+    },
+    {
+      "id": "intelics-soc-analyst-level1-lagos",
+      "date_sent": "2026-12-28",
+      "title": "SOC Analyst, Level 1",
+      "company": "Intelics Solutions",
+      "remote": "Lagos",
+      "salary": "Not listed",
+      "url": "https://www.myjobmag.com/jobs-by-title/security-operations-center-soc-analyst"
+    },
+    {
+      "id": "ibom-innovation-soc-analyst-intern",
+      "date_sent": "2026-12-28",
+      "title": "SOC Analyst Intern",
+      "company": "Ibom Innovation Network",
+      "remote": "Nigeria",
+      "salary": "Not listed",
+      "url": "https://ng.indeed.com/q-soc-analyst-jobs.html"
+    },
+    {
+      "id": "agile-defense-cyber-watch-analyst-3-weekends",
+      "date_sent": "2026-12-28",
+      "title": "Cyber Watch Analyst 3 (Weekend Swing/Night shifts)",
+      "company": "Agile Defense",
+      "remote": "Remote (listed as hiring from Africa - verify shift/timezone)",
+      "salary": "Not listed",
+      "url": "https://www.wehireafricans.com/remote-jobs/nigeria/cybersecurity"
+    },
+    {
+      "id": "plata-card-product-security-engineer-junior",
+      "date_sent": "2026-12-28",
+      "title": "Product Security Engineer (Junior+)",
+      "company": "Plata Card",
+      "remote": "Open worldwide",
+      "salary": "Not listed",
+      "url": "https://www.wehireafricans.com/remote-jobs/nigeria/cybersecurity"
+    },
+    {
+      "id": "turing-cybersecurity-expert",
+      "date_sent": "2026-12-28",
+      "title": "Cybersecurity Expert (data labeling & investigation for AI labs)",
+      "company": "Turing",
+      "remote": "Remote (contract, verify Nigeria eligibility)",
+      "salary": "Not listed",
+      "url": "https://www.remoterocketship.com/us/jobs/soc-analyst/"
+    },
+    {
+      "id": "wehireafricans-cybersecurity-board",
+      "date_sent": "2026-12-28",
+      "title": "31 vetted remote cybersecurity roles open from Nigeria",
+      "company": "WeHireAfricans (board)",
+      "remote": "Remote (explicitly hires from Nigeria / no country restriction)",
+      "salary": "Varies (many USD-paid)",
+      "url": "https://www.wehireafricans.com/remote-jobs/nigeria/cybersecurity"
     }
   ]
 }
