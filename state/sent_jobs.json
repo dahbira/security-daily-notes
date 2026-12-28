@@ -1,6 +1,6 @@
 {
   "keep_days": 30,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "Rolling window of roles already sent in the morning job digest; used to avoid re-sending duplicates. Full history lives in the automation state store.",
   "jobs": [
     {
@@ -398,6 +398,114 @@
       "remote": "Remote (explicitly hires from Nigeria / no country restriction)",
       "salary": "Varies (many USD-paid)",
       "url": "https://www.wehireafricans.com/remote-jobs/nigeria/cybersecurity"
+    },
+    {
+      "id": "zoracom-soc-analyst-lekki",
+      "date_sent": "2026-12-29",
+      "title": "SOC Analyst (triage, threat hunting, SIEM/IDS/EDR)",
+      "company": "Zoracom",
+      "remote": "On-site, Lekki, Lagos",
+      "salary": "Not listed",
+      "url": "https://ng.indeed.com/q-cyber-security-l-lagos-jobs.html"
+    },
+    {
+      "id": "bincom-dev-center-cyber-security-trainee",
+      "date_sent": "2026-12-29",
+      "title": "Cyber Security Trainee (December 2026 cohort)",
+      "company": "Bincom Dev Center",
+      "remote": "Nigeria (trainee program)",
+      "salary": "Not listed",
+      "url": "https://ng.indeed.com/q-cyber-security-soc-analyst-jobs.html"
+    },
+    {
+      "id": "vernovi-security-engineer-lagos",
+      "date_sent": "2026-12-29",
+      "title": "Security Engineer (client systems + internal infra)",
+      "company": "Vernovi Cyber",
+      "remote": "Hybrid, Lagos (2 days office/week)",
+      "salary": "NGN 400,000/month",
+      "url": "https://vernovi.io/careers/security-consultant"
+    },
+    {
+      "id": "vernovi-security-consultant-lagos",
+      "date_sent": "2026-12-29",
+      "title": "Security Consultant (ISO 27001, NDPA, CBN framework)",
+      "company": "Vernovi Cyber",
+      "remote": "Hybrid, Lagos (some travel to Abuja/Kenya/Ghana)",
+      "salary": "NGN 400,000/month",
+      "url": "https://vernovi.io/careers/security-consultant"
+    },
+    {
+      "id": "svmtr-astrm-soc-analyst-lagos",
+      "date_sent": "2026-12-29",
+      "title": "Security Operations Center Analyst",
+      "company": "SVMTR | ASTRM",
+      "remote": "Lagos (check posting)",
+      "salary": "Not listed",
+      "url": "https://www.glassdoor.com/Job/lagos-cyber-security-jobs-SRCH_IL.0,5_IC2543876_KO6,20.htm"
+    },
+    {
+      "id": "horizon3-soc-analyst-remote",
+      "date_sent": "2026-12-29",
+      "title": "SOC Analyst (SIEM detections, cloud-native security)",
+      "company": "Horizon3.ai",
+      "remote": "Remote (verify eligibility from Nigeria)",
+      "salary": "Not listed",
+      "url": "https://www.remoterocketship.com/us/jobs/soc-analyst/"
+    },
+    {
+      "id": "optiv-remote-threat-analyst-mdr",
+      "date_sent": "2026-12-29",
+      "title": "Remote Threat Analyst (MDR, 24/7 SOC, SIEM/EDR/UEBA)",
+      "company": "Optiv",
+      "remote": "Remote (verify eligibility)",
+      "salary": "Not listed",
+      "url": "https://www.remoterocketship.com/us/jobs/soc-analyst/"
+    },
+    {
+      "id": "meriplex-cybersecurity-analyst-mdr",
+      "date_sent": "2026-12-29",
+      "title": "Cybersecurity Analyst (managed detection & response)",
+      "company": "Meriplex",
+      "remote": "Remote (verify eligibility)",
+      "salary": "Not listed",
+      "url": "https://www.remoterocketship.com/us/jobs/soc-analyst/"
+    },
+    {
+      "id": "trapp-technology-incident-response-analyst",
+      "date_sent": "2026-12-29",
+      "title": "Incident Response Analyst (ArmorPoint, malware analysis)",
+      "company": "Trapp Technology",
+      "remote": "Remote (verify eligibility)",
+      "salary": "Not listed",
+      "url": "https://www.remoterocketship.com/us/jobs/soc-analyst/"
+    },
+    {
+      "id": "netcov-incident-response-analyst",
+      "date_sent": "2026-12-29",
+      "title": "Incident Response Analyst (24/7 SOC, playbooks)",
+      "company": "NetCov",
+      "remote": "Remote (verify eligibility)",
+      "salary": "Not listed",
+      "url": "https://www.remoterocketship.com/us/jobs/soc-analyst/"
+    },
+    {
+      "id": "lincoln-financial-cyber-investigations",
+      "date_sent": "2026-12-29",
+      "title": "Cyberattack Investigations Analyst (SIEM/email/identity/cloud evidence)",
+      "company": "Lincoln Financial",
+      "remote": "Remote (US - verify eligibility)",
+      "salary": "Not listed",
+      "url": "https://www.remoterocketship.com/us/jobs/soc-analyst/"
+    },
+    {
+      "id": "glassdoor-tier2-noc-analyst-remote",
+      "date_sent": "2026-12-29",
+      "title": "IT Tech Support - Tier 2 NOC Analyst",
+      "company": "Via Glassdoor (Easy Apply)",
+      "remote": "Remote (verify eligibility)",
+      "salary": "USD 25-29/hour",
+      "url": "https://www.glassdoor.com/Job/remote-help-desk-analyst-jobs-SRCH_IL.0,6_IS11047_KO7,24.htm"
     }
   ]
 }
