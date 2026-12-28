@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28",
-  "day_count": 20,
+  "updated": "2026-12-29",
+  "day_count": 21,
   "rotation": "Security+ SY0-701 domains in order: threats/attacks -> architecture -> implementation -> operations -> governance; every 4th day = next Wazuh home SOC lab step",
   "current_domain": "implementation (started day 17) -> next: operations, governance",
   "covered": [
@@ -143,13 +143,20 @@
       "type": "lab_step",
       "topic": "Wazuh home SOC lab step 5: detection timeline write-up - reconstruct the day-16 simulated attack as a minute-by-minute timeline (dashboard + indexer JSON export), MITRE ATT&CK mapping, portfolio-ready incident narrative",
       "file": "notes/2026-12-28-wazuh-lab-05-detection-timeline-writeup.md"
+    },
+    {
+      "date": "2026-12-29",
+      "day": 21,
+      "type": "study_note",
+      "topic": "Cryptography & PKI implementation: symmetric vs asymmetric, hashing, digital signatures, certificates, key management, encryption at rest/in transit/in use - SOC detection angles (rogue certs, downgrade attempts, expired certs)",
+      "file": "notes/2026-12-29-cryptography-pki-implementation.md"
     }
   ],
   "next": {
-    "day": 21,
+    "day": 22,
     "type": "study_note",
     "domain": "implementation",
-    "suggested_topic": "Cryptography & PKI implementation: symmetric vs asymmetric, hashing, digital signatures, certificates, key management, encryption at rest/in transit/in use - SOC detection angles (rogue certs, downgrade attempts, expired certs)"
+    "suggested_topic": "Secure application development & data protection: secure SDLC/DevSecOps, input validation, code review vs SAST/DAST, data classification, DLP, masking & tokenization - SOC detection angles (DLP alerts, WAF events, abnormal data flows)"
   },
   "lab_track": {
     "note": "Every 4th day is a lab step. Day 4 manager install, Day 8 Windows agent, Day 12 Sysmon config, Day 16 first simulated attack, Day 20 detection timeline write-up done. Day 24 next = custom alerting rules.",
